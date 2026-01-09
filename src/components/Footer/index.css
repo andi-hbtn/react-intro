@@ -1,0 +1,17 @@
+.footer {
+    height: 50px;
+    background-color: rgb(134, 87, 87);
+    overflow: hidden;
+}
+
+.footer>img {
+    width: 80px;
+    height: 80px;
+    display: block;
+    float: left;
+}
+
+.footer>span {
+    display: block;
+    float: right;
+}

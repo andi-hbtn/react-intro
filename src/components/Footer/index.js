@@ -1,11 +1,13 @@
 import logo192 from "../../images/logo192.png";
-const Footer = () => {
+import "./index.css";
+
+const FooterHome = () => {
     return (
-        <footer>
-            <img src={logo192} alt="this is for test case"/>
-            <p>This is the footer</p>
+        <footer className="footer">
+            <img src={logo192} alt="footer-img" />
+            <span>© Company 2017-2018</span>
         </footer>
     )
 }
 
-export default Footer;
+export default FooterHome;

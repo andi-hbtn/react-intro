@@ -1,12 +1,12 @@
 import ReactDOM from 'react-dom/client';
-import Home from './Home';
+import HomePage from "./Pages/Home";
 import 'bootstrap/dist/css/bootstrap.min.css';
 import reportWebVitals from './reportWebVitals';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   // <React.StrictMode>
-  <Home />
+  <HomePage />
   //</React.StrictMode>
 );
 
